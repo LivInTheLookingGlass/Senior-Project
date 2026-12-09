@@ -11,6 +11,7 @@ def verify(string):
     timeout -- Must be greater than the current time
     """
     from common.bounty import verify
+    from common import safeprint
     return verify(string)
 # The following is an identical copy of the common.bounty one. To change specifics, uncomment it.
 #    test = string
@@ -50,6 +51,7 @@ def verify(string):
 def addBounty(bounty):
     """Verify a bounty, and add it to the list if it is valid"""
     from common.bounty import addBounty
+    from common import safeprint
     return addBounty(bounty)
 # The following is an identical copy of the common.bounty one. To change specifics, uncomment it.
 #    first = False
